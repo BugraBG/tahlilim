@@ -1,0 +1,14 @@
+# gercek yapilandirma (gizli anahtar icerir), commit edilmez
+/config/config.php
+
+# Yüklenen dosyalar (web kökü dışında tutulur)
+/uploads/*
+!/uploads/.gitkeep
+!/uploads/.htaccess
+
+# Sistem / editör
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/

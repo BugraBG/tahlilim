@@ -1,0 +1,3 @@
+# Bu dizin web kökü dışında olmalıdır. Yine de bir güvenlik katmanı olarak,
+# yanlış yapılandırmaya karşı doğrudan HTTP erişimini reddediyoruz.
+Require all denied

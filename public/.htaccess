@@ -1,0 +1,12 @@
+# =====================================================================
+#  public/.htaccess — web kökü ayarları
+# ---------------------------------------------------------------------
+#  - Premium hata sayfaları (404 / 500)
+#  - Dizin listelemeyi kapat
+#  XAMPP'ta proje "htdocs/tahlil-aciklayici" altındadır; yollar buna göredir.
+# =====================================================================
+
+Options -Indexes
+
+ErrorDocument 404 /tahlil-aciklayici/public/404.php
+ErrorDocument 500 /tahlil-aciklayici/public/500.php
